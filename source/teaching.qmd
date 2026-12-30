@@ -1,0 +1,125 @@
+---
+pagetitle: Teaching | Hashim Malallah
+description: Courses and student evaluations in political science at Florida State University.
+url: teaching.html
+teaching: true
+---
+
+```{=html}
+<div class="page-title"><h1>Teaching</h1>
+  <div class="jump"><a href="#instructor-of-record">Instructor of record</a>
+    <a href="#teaching-assistant">Teaching assistant</a>
+    <a href="#teaching-evaluations">Evaluations</a></div>
+</div>
+<section class="group" id="instructor-of-record">
+  <h2>Instructor of record</h2>
+  <div>
+<p id="florida-state-university" class="label">Florida State University</p>
+    <div class="course"><h3>U.S. Foreign Policy</h3><p class="meta">Fall 2025, Spring 2026, Fall 2026</p></div>
+    <div class="course"><h3>Introduction to American Government (Asynchronous)</h3><p class="meta">Summer 2025, Summer 2026</p></div>
+  </div>
+</section>
+<section class="group" id="teaching-assistant">
+  <h2>Teaching assistant</h2>
+  <div>
+<p id="florida-state-university-1" class="label">Florida State University</p>
+    <div class="course"><h3>Political Science Research Methods</h3><p class="meta">Fall 2026</p></div>
+    <div class="course"><h3>Introduction to International Relations</h3><p class="meta">Fall 2023, Spring 2024</p></div>
+    <div class="course"><h3>Introduction to American Government</h3><p class="meta">Fall 2022, Spring 2023, Fall 2024, Spring 2025</p></div>
+  </div>
+</section>
+<figure class="quote">
+  <blockquote>“I really appreciated Professor Malallah’s ability to connect the course material to real-world events and issues in American foreign policy.”</blockquote>
+  <figcaption>Student evaluation &nbsp;·&nbsp; U.S. Foreign Policy, Fall 2026</figcaption>
+</figure>
+<section class="group" id="teaching-evaluations">
+  <h2>Teaching evaluations</h2>
+  <div>
+<article>
+      <h3>U.S. Foreign Policy</h3>
+      <details>
+        <summary>Fall 2026</summary>
+        <blockquote>Definitely my favorite professor of the semester, thank you Hashim!</blockquote>
+        <blockquote>Out of all the classes I have taken at FSU, this is by far my favorite one. I learned so much and wish I could’ve taken this class sooner. If I had an extra year, I would absolutely enroll in another one of Professor Mallalah’s classes. He is an intelligent, understanding teacher who wants the best for his students and definitely one of the best teachers I have had. I will remember the information I learned from this class for life.</blockquote>
+        <blockquote>Hashim does a great job of communicating with and engaging his students. Class discussions and the organization of the course stimulated my interest and even facilitated my ability to make friends in the class. He’s extremely understanding with his students and you can tell he really wants you to not just succeed in the course but learn and be more interested in the subject matter. Hashim’s performance was truly outstanding and i have never had a professor really bring a course alive like he did. The expectations were clear, consistent, and easy to follow. His passion for the subject really shows in his classes and even his students. Although he allowed a few unexcused absences in his course and I typically dread attending class, I pretty much attended every class and got excited to show up every Tuesday and Wednesday. We need more professors like him.</blockquote>
+        <blockquote>I really appreciated Professor Malallah’s ability to connect the course material to real-world events and issues in American foreign policy. His lectures helped me develop a deeper understanding of how public opinion, political institutions, and interest groups influence foreign policy decisions. I also found the policy memo project really valuable because it allowed me to apply the concepts we learned throughout the semester to real-world situations while strengthening my research and collaborative skills. Overall, I appreciated his knowledge of the subject and the opportunity to develop a better understanding of American foreign policy.</blockquote>
+        <blockquote>One of the most valuable aspects of Hashim’s instruction is the perspective he brings to the study of American foreign policy. Having grown up in Kuwait, he offers a perspective that extends beyond the traditional American lens through which these subjects are often examined. I find it particularly valuable to hear him contextualize American foreign policy within the broader international community and encourage students to consider how American decisions are perceived and experienced abroad. Additionally, Hashim is an exceptionally communicative and approachable instructor. He creates an environment where we can feel comfortable asking questions, expressing differing opinions, and engaging in meaningful discussions. I particularly appreciate that he treats students with genuine kindness and respect while still challenging them to think critically. His ability to make complex international issues accessible and encourage open dialogue has made this course especially rewarding.</blockquote>
+        <blockquote>Hashim Malallah is a great professor who is incredibly engaging and relatable. His ability to explain complex concepts in an accessible and interesting manner makes learning both enjoyable and effective. I particularly appreciate how he encourages students to think critically rather than simply memorize information. By connecting course material to real-world examples and encouraging us to consider different perspectives, he inspires us to develop a deeper understanding of the topics we discuss. His enthusiasm for teaching is evident and creates a positive learning environment.</blockquote>
+        <blockquote>Hashim demonstrates a huge amount of respect for all of his students, welcoming different opinions and opens the class up for discussion frequently. You can tell he truly enjoys the subject matter and teaching it.</blockquote>
+        <blockquote>I am a big fan of slides and smart people, and Hashim incorporates both! A lot of recent American foreign policy focuses on the Middle East, and Hashim being from the UAE allows for a cool perspective on some issues that I wouldn’t have had otherwise. Hashim is incredibly friendly and social and encourages students to discuss issues. Big fan of the discussion questions he leaves on the board! I love interacting with my peers. #friendship</blockquote>
+        <blockquote>He seemed very passionate about the subject of the class! It made it more engaging and made me want to understand the subject. He is the best professor I’ve had. He gave us quizzes on current events to keep us informed</blockquote>
+        <blockquote>The lectures are very informational and he addresses the information in a way that is easily retainable. His knowledge of the material is that he is presenting is very apparent.</blockquote>
+        <blockquote>I found Professor Malallah’s PowerPoint slides and lectures to be extremely valuable for learning. His slides include images that correlate with the lecture topic, group discussions, and nicely organized information focusing on the most important aspects of the lecture, which I found very helpful in keeping me engaged and knowledgeable.</blockquote>
+        <blockquote>He is very engaging with the class and truly cared about interacting with students. He is very knowledgeable about the subject matter and encouraged us to share our perspectives on different foreign policy issues.</blockquote>
+        <blockquote>I was a huge fan of the Policy Memo project at the end of the semester! Hashim asked us to do an in-depth analysis of current US foreign policy in order to propose a superior alternative. We had to draw on knowledge of the theories, structures, and dynamics of foreign relations to develop our proposals, and then defend it before the class. This was an extremely hands-on assignment which enhanced my understanding of and attentiveness to American foreign relations. Hashim is also a very engaging lecturer who clearly possesses a valuable understanding of the subject matter. Throughout the class, he consistently emphasized current events to contextualize and substantiate course content. He seems extremely passionate about this field of study, and his clear enthusiasm has elevated this class to its place among my favorites.</blockquote>
+        <blockquote>Hashim’s class structure was extremely well and provided a balance of engagement and lecture.</blockquote>
+        <blockquote>He is very encouraging, always present, and attentive to both the needs of the class as a whole and the individual needs of each student. As a result, we never feel lost or left behind.</blockquote>
+        <blockquote>I cannot think of anything that could be improved. This was an amazing class, and he made complex subjects understandable and engaging.</blockquote>
+        <blockquote>Despite it being a bigger class, but not really a lecture hall, you could tell Hashim cared about all of us and had a passion for what he was teaching.</blockquote>
+        <blockquote>Hashim was very open about where we could go to for more information, what resources we would find helpful, and made expectations very clear so they were easier to understand and meet.</blockquote>
+        <blockquote>I have found his slide presentations to be very helpful for learning, they are clear and concise, while still conveying their point</blockquote>
+        <blockquote>Hashim’s usage of consistent group discussions and work was very valuable to learning opposing but valid viewpoints, which is important in foreign policy work.</blockquote>
+        <blockquote>I really enjoyed the fact that the course was very discussion-based and I felt comfortable expressing my thoughts regarding the material with the instructor.</blockquote>
+        <blockquote>Hashim was a very approachable instructor; he made the themes digestible and would always offer support if needed.</blockquote>
+      </details>
+      <details>
+        <summary>Spring 2026</summary>
+        <blockquote>Overall, I really enjoyed this class and it was very interactive and fun. Hashim is very easy to talk to about grades and assignments and very helpful with everything.</blockquote>
+        <blockquote>I enjoy the class is a mix of presenting and discussion. I think it is important to learn our peers persepctives. Also, the fact that this class is continuously updated based on daily events is important as there are many topics to discuss.</blockquote>
+        <blockquote>I love how knowledgable he is and how he asks class/group questions to engage the subject (we can learn from each other) . I also enjoy how he keeps us up to date with each current issue as well as other ones in the past. Great teacher</blockquote>
+        <blockquote>I really like how he encourages discussion and will come sit with the groups. I really appreciate the level of engagement he provides for the class.</blockquote>
+        <blockquote>I really enjoyed how he would always ask the class questions about what we learned in class and made the class very interactive and fun. He also would ask us about sports and weekend plans we had to make use feel more comfortable and involved.</blockquote>
+        <blockquote>I like that he would post the powerpoints so I could take notes on them directly on my Ipad while he gave the lectures.</blockquote>
+        <blockquote>How he went into great detail and talked about real world issues</blockquote>
+        <blockquote>Discussion based learning, good lecture.</blockquote>
+        <blockquote>amazing teacher</blockquote>
+      </details>
+      <details>
+        <summary>Fall 2025</summary>
+        <blockquote>Really enjoyed this class. Such a nice professor and I learned so much. He really knew how to engage the class and taught very well. I like how engaged he was with students.</blockquote>
+        <blockquote>I really enjoyed his passion for teaching and connecting with each student. His class never felt like a burden to attend, mostly because he was always in a positive mood and kept me interested and engaged. He mixed in Kahoots and group discussions which made the class a lot more fun.</blockquote>
+        <blockquote>The collaborative environment that Hashim created in the classroom was great, and I was able to learn a lot from him and from my peers. His lectures were also very informative and interesting.</blockquote>
+        <blockquote>I loved this course with Professor Malallah! I would definitely recommend it to other students.</blockquote>
+        <blockquote>Overall, I think he is an excellent teacher and has been my favorite teacher at FSU. I don’t know if I can think of any suggestions because I truly enjoyed his class.</blockquote>
+        <blockquote>He genuinely cares about the students and is extremely passionate about his work.</blockquote>
+        <blockquote>I really hope he keeps teaching. He told us that he has always had a passion for teaching and that we were his first ever in-person class. I want to say thank you for this class, it really made me feel confident in my choice of major and what I want to do for my career. Mr.&nbsp;Malallah’s passion for the subject combined with him being an amazing human being made this class such an enjoyable experience for me.</blockquote>
+        <blockquote>I really enjoyed his lectures and learned a lot. I like the amount of discussion and the surveys due before class really got you thinking about the lecture material before class.</blockquote>
+        <blockquote>The way Professor Malallah connects with students is crucial to it being an engaging class. He also does a good job encouraging students to speak and incorporating fun/innovate experiences.</blockquote>
+        <blockquote>He made the class engaging, not just lecture-based, which really helped.</blockquote>
+        <blockquote>I appreciate your passion for teaching and your efforts to engage students. Your speaker notes are especially helpful during review sessions and when it’s hard to understand what is being said.</blockquote>
+        <blockquote>He is very hands on and I like that he makes us engage in discussion to help test our own knowledge of the subjects. I also think his lectures were very helpful.</blockquote>
+        <blockquote>I found the cheat sheet for exams incredibly useful. I felt that the process of handwriting and making these sheets genuinely taught me the content to the point I didn’t even fully use them on the exam. The instructor is so passionate about the topics in this class that I was truly excited to come to class and listen to his lectures.</blockquote>
+        <blockquote>Hashim made the course very engaging by using video clips, real world examples, and discussions. These discussions were a great tool because they allowed us to apply the content and think critically, and get a break from lecturing to engage with our peers.</blockquote>
+        <blockquote>he was a very fun professor. he makes it clear that he has much to improve on and takes criticism seriously.</blockquote>
+        <blockquote>The projects required use of knowledge of the class and other international relations knowledge which allowed me to practice my skills, and taught me valuable lessons about IR.</blockquote>
+        <blockquote>He has been incredibly flexible and interested in student feedback, which has made this course one that meets the needs of students while holding us to a high standard. For example, we talked about the first exam and aspects that we found difficult and this was met with open feedback rather than frustration.</blockquote>
+        <blockquote>I liked the class discussions and the real-world examples and news stories that we read.</blockquote>
+        <blockquote>His lectures are good, and the assigned course materials are well written and informed.</blockquote>
+        <blockquote>The class discussion quizzes before class helped to prepare critical questions for the days lecture.</blockquote>
+        <blockquote>The group discussions were a very good aspect of this course</blockquote>
+      </details>
+    </article>
+    <article>
+      <h3>Introduction to American Government (Asynchronous)</h3>
+      <details>
+        <summary>Summer 2026</summary>
+        <blockquote>Clear Communication and expectations for course set well from the start of the semester.</blockquote>
+        <blockquote>I see the discussion aspects of our homework the most beneficial, as they promote critical thinking.</blockquote>
+        <blockquote>I think he used his knowledge of the subjects and his social skills to make the townhall discussions flow smoothly and naturally.</blockquote>
+        <blockquote>The integration of area specific examples with a special focus on Florida was very helpful and interesting and I very much enjoyed that the course material was specifically targeted at us.</blockquote>
+        <blockquote>Due to this class being mostly asynchronous, there isn’t much for me to critique in regards to his teaching ability. In the short time I was with him, he was exceptional as a teacher.</blockquote>
+        <blockquote>everything was great. wouldn’t change anything</blockquote>
+      </details>
+      <details>
+        <summary>Summer 2025</summary>
+        <blockquote>He was always very intriguing to talk to during the town hall meetings, he understood what I was always saying and proposed questions.</blockquote>
+        <blockquote>His weekly town halls and lectures are pretty engaging. It’s nice to be able to discuss with our peers and share opinions on these modern topics. He explains multiple angles when introducing more complex topics.</blockquote>
+        <blockquote>Great professor.</blockquote>
+        <blockquote>Nothing specific. The mini lectures are informative and his questions are thought provoking.</blockquote>
+        <blockquote>Great instructor, makes accommodations for online varying schedules which is super helpful to get the most out of the class.</blockquote>
+        <blockquote>I think that the guided textbook style course is effective, where we can read through the chapter and then reflect on what we read through questions.</blockquote>
+      </details>
+    </article>
+  </div>
+</section>
+```

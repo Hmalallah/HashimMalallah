@@ -1,0 +1,40 @@
+---
+pagetitle: Hashim Malallah | Political Science
+description: Hashim Malallah studies international conflict, cooperation and U.S. foreign policy at Florida State University.
+home: true
+---
+
+```{=html}
+<section class="hero" id="hello">
+  <div>
+    <p class="label">Political Science</p>
+    <h1>Hashim Malallah</h1>
+    <p class="role">Ph.D. Candidate at Florida State University</p>
+    <p class="intro">I study international conflict and cooperation in the Middle East and North Africa, with a focus on U.S. foreign policy. My dissertation examines how domestic and international politics shape which sides outside powers support in conflicts.</p>
+    <div class="actions">
+      <a class="button" href="research.html">View research &nbsp; →</a>
+      <a class="line" href="Malallah_CV.pdf">View CV (PDF) &nbsp; ↗</a>
+      <a class="line bio-link" href="about.html">Full bio →</a>
+    </div>
+  </div>
+  <img src="portrait.webp" width="800" height="1067" alt="Hashim Malallah by the water">
+</section>
+<section class="selected">
+  <div class="heading">
+    <h2>Selected research</h2>
+    <a class="line" href="research.html" aria-label="View all research">View all &nbsp; →</a>
+  </div>
+  <a class="item" href="research.html#mena">
+    <div>
+      <h3>U.S. Foreign Policy and MENA Israeli Relations: A Quantitative Approach</h3>
+      <p>Revise and resubmit &nbsp;·&nbsp; <em>International Studies Quarterly</em></p>
+    </div>
+  </a>
+  <a class="item" href="research.html#visits">
+    <div>
+      <h3>When Do Visits Lead to Concessions? Alliedness and Host-State Responses to U.S. Presidential Visits</h3>
+      <p>Working paper &nbsp;·&nbsp; With James Kim and Chamseul Yu</p>
+    </div>
+  </a>
+</section>
+```

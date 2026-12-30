@@ -1,0 +1,24 @@
+---
+pagetitle: About | Hashim Malallah
+description: Biography, research interests and education of Hashim Malallah, Ph.D. candidate in political science at Florida State University.
+url: about.html
+about: true
+---
+
+```{=html}
+<section class="hero about">
+  <div>
+    <p class="label">About</p>
+    <h1>Hashim Malallah</h1>
+    <p>I am a Ph.D.&nbsp;candidate in Political Science at Florida State University. I study international conflict and cooperation, primarily within the context of MENA politics and American foreign policy. My dissertation focuses on the intersection of domestic and international politics to explain variation in third-party support for conflict actors.</p>
+    <p>Methodologically, my work combines causal inference techniques for observational data, machine learning, and text-as-data methods.</p>
+    <p>My other projects examine the consequences of high-level diplomatic visits, with implications for interstate peace processes, host states’ policy concessions, recognition politics, and international oil trade.</p>
+    <p>Prior to FSU, I received my MA from New York University, and my BA from Temple University.</p>
+    <div class="actions">
+      <a class="button" href="Malallah_CV.pdf">View CV (PDF) ↗</a>
+      <a class="line" href="contact.html">Contact →</a>
+    </div>
+  </div>
+  <img src="portrait.webp" width="800" height="1067" alt="Hashim Malallah by the water">
+</section>
+```

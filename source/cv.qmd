@@ -1,0 +1,18 @@
+---
+pagetitle: Curriculum vitae | Hashim Malallah
+description: View or download the curriculum vitae of Hashim Malallah.
+url: cv.html
+cv: true
+---
+
+```{=html}
+<div class="page-title"><h1>Curriculum vitae</h1></div>
+<section class="cv">
+  <h2>Hashim Malallah</h2>
+  <p>Ph.D. Candidate in Political Science<br>Florida State University</p>
+  <div class="actions">
+    <a class="button" href="Malallah_CV.pdf">View CV (PDF) ↗</a>
+    <a class="line" href="Malallah_CV.pdf" download>Download CV ↓</a>
+  </div>
+</section>
+```

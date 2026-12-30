@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$pagetitle$</title>
+  <meta name="description" content="$description$">
+  <link rel="canonical" href="https://hmalallah.github.io/HashimMalallah/$url$">
+  <meta property="og:title" content="$pagetitle$">
+  <meta property="og:description" content="$description$">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://hmalallah.github.io/HashimMalallah/IMG_6813.jpeg">
+  <meta property="og:url" content="https://hmalallah.github.io/HashimMalallah/$url$">
+  <link rel="icon" type="image/webp" href="flower.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="index.html"><img src="flower.webp" width="38" height="41" alt="">Hashim Malallah</a>
+    <button type="button" hidden aria-label="Menu" aria-controls="pages" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M2 5h20M2 12h20M2 19h20"/><path d="M4 4l16 16M4 20L20 4"/>
+      </svg>
+    </button>
+    <div id="pages">
+      <a href="index.html"$if(home)$ aria-current="page"$endif$>Home</a>
+      <a href="research.html"$if(research)$ aria-current="page"$endif$>Research</a>
+      <a href="teaching.html"$if(teaching)$ aria-current="page"$endif$>Teaching</a>
+      <a href="contact.html"$if(contact)$ aria-current="page"$endif$>Contact</a>
+      <a href="Malallah_CV.pdf" aria-label="CV (PDF)">CV ↗</a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+$body$
+</main>
+<footer>
+  <a href="mailto:hmalallah@fsu.edu">hmalallah@fsu.edu</a>
+  <a href="https://orcid.org/0009-0001-8882-245X">ORCID</a>
+  <a href="https://www.linkedin.com/in/hashim-malallah-4528ab383/">LinkedIn</a>
+  <a href="about.html"$if(about)$ aria-current="page"$endif$>About</a>
+  <a href="cv.html"$if(cv)$ aria-current="page"$endif$>Curriculum vitae</a>
+</footer>
+</body>
+</html>
