@@ -4,9 +4,9 @@ description: Email, professional profiles and mailing address for Hashim Malalla
 url: contact.html
 contact: true
 banner: contact
-photo: teaching
+photo: kuwait-bay
 pixels: 2560
-scene: Kuwait City skyscrapers at night
+scene: Kuwait City skyline reflected in the bay beneath blue-gray clouds
 heading: Contact
 ---
 
@@ -27,4 +27,5 @@ heading: Contact
     <a class="item" href="https://www.instagram.com/mhalallah">Instagram</a>
   </section>
 </div>
+<p class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline.jpg">Kuwait City Skyline</a> by Dss98 · Cropped and shaded for the banner · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a></p>
 ```

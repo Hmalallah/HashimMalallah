@@ -106,12 +106,12 @@ nav a:focus-visible { outline-color: white; }
 .home .skyline { object-position: 48% 20%; }
 .research .skyline { object-position: 41% 35%; }
 .teaching .skyline { object-position: 50% 0; }
-.contact .skyline { object-position: 24% 70%; }
+.contact .skyline { object-position: 50% 48%; }
 /* At the height caps, keep the globes and the waterline in frame. */
 @media (min-width: 1600px) {
   .home .skyline { object-position: 48% 35%; }
   .research .skyline { object-position: 41% 43%; }
-  .contact .skyline { object-position: 24% 74%; }
+  .contact .skyline { object-position: 50% 50%; }
 }
 .headline { text-shadow: 0 1px 5px #03112780, 0 2px 18px #03112788; padding-inline: 4%; text-align: center; }
 .headline h1 {
@@ -170,6 +170,8 @@ details blockquote { margin: 10px 0 24px; padding-left: 20px; border-left: 2px s
 main .contact { grid-template-columns: 1fr 42%; padding: 56px 0; }
 .contact .item { padding-block: 13px; font: 23px var(--serif); }
 .email { display: inline-block; font: 32px var(--serif); margin-bottom: 48px; }
+.photo-credit { margin-bottom: 22px; font-size: 13px; color: var(--muted); }
+.photo-credit a { text-decoration: underline; text-underline-offset: 3px; }
 address { font-style: normal; font-size: 19px; }
 .cv { padding: 54px 0; }
 .cv p { margin: 16px 0 28px; }
@@ -226,6 +228,8 @@ address { font-style: normal; font-size: 19px; }
   .banner.research, .banner.teaching { min-height: 270px; }
   .banner { min-height: clamp(270px, 53vw, 340px); }
   .teaching .skyline { object-position: 56% 18%; }
+  .banner.contact { overflow: clip; }
+  .contact .skyline { min-height: 126%; }
   .biography { display: flex; flex-direction: column; margin: 32px 0; }
   .biography h2 { margin-bottom: 24px; font-size: 32px; }
   .biography img { order: 1; width: min(58%,220px); margin: 0 auto 24px; }
