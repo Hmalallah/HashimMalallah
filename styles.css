@@ -17,7 +17,7 @@ body {
   flex-direction: column;
   font: 17px/1.65 "Helvetica Neue", Arial, sans-serif;
 }
-main, nav, footer { width: min(1060px, 88%); margin-inline: auto; }
+main, nav { width: min(1060px, 88%); margin-inline: auto; }
 main { flex: 1; }
 h1, h2, h3, p, figure, blockquote { margin: 0; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; text-wrap: pretty; }
@@ -38,13 +38,13 @@ a:hover, summary:hover { color: var(--gold); }
   color: var(--gold);
   margin-bottom: 18px;
 }
-.actions, .jump, footer, #pages, .item, nav, .brand, .hero, .page-title {
+.actions, .jump, #pages, .item, nav, .brand, .hero, .page-title {
   display: flex;
   align-items: center;
 }
 nav, .item, .page-title { justify-content: space-between; }
-.actions, .jump, footer, #pages { font-size: 15px; font-weight: 500; }
-.actions, .jump, footer { flex-wrap: wrap; gap: 10px 26px; }
+.actions, .jump, #pages { font-size: 15px; font-weight: 500; }
+.actions, .jump { flex-wrap: wrap; gap: 10px 26px; }
 .button { background: #173950; padding: 12px 22px; border-radius: 4px; color: white; }
 .button:hover { color: white; background: #285574; }
 .line, .jump a { padding-block: 5px; border-bottom: 1px solid var(--accent); }
@@ -87,6 +87,19 @@ nav a:focus-visible { outline-color: white; }
   min-height: clamp(320px, 29vw, 560px);
 }
 .banner nav { position: absolute; top: 0; }
+.photo-source {
+  position: absolute;
+  right: 12px;
+  bottom: 8px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  color: white;
+  filter: drop-shadow(0 1px 3px #061427);
+}
+.photo-source:hover { color: #ffdf97; }
+.photo-source:focus-visible { outline-color: white; }
 .skyline, .banner::after {
   position: absolute;
   inset: 0;
@@ -128,11 +141,6 @@ nav a:focus-visible { outline-color: white; }
 }
 .home h1 { font-size: clamp(44px,5.1vw,110px); }
 .headline p { align-self: end; font: italic clamp(19px,1.8vw,33px)/1.45 Georgia,serif; color: white; text-wrap: balance; }
-footer { padding: 32px 0; border-top: var(--line); color: var(--muted); font-weight: 400; }
-footer a:first-child { margin-right: auto; }
-footer a { padding-block: 5px; }
-footer .photo-source { display: grid; place-items: center; width: 28px; min-height: 32px; }
-footer [aria-current] { color: var(--gold); }
 
 /* Biography */
 .hero { padding: 66px 0; gap: 7%; }
@@ -251,7 +259,7 @@ address { font-style: normal; font-size: 19px; }
   .hero img { position: absolute; right: 0; top: 36px; width: min(29%, 118px); }
   .hero h1 { width: 65%; max-width: 330px; margin-bottom: 22px; }
   .label { font-size: 10.5px; margin-bottom: 12px; }
-  .actions, .jump, footer { gap: 12px 18px; font-size: 14px; }
+  .actions, .jump { gap: 12px 18px; font-size: 14px; }
   .button { padding: 12px 15px; }
   .item { gap: 14px; }
   .meta, .item p, figcaption { font-size: 14px; }
@@ -261,8 +269,6 @@ address { font-style: normal; font-size: 19px; }
   main .contact { grid-template-columns: 1fr; gap: 36px; }
   .email { font-size: 27px; margin-bottom: 32px; }
   .contact .item, address { font-size: 18px; }
-  footer { padding-block: 22px; gap: 6px 18px; }
-  footer a:first-child { flex-basis: 100%; }
 }
 @media (max-width: 380px) {
   .paper summary { margin-left: 153px; }

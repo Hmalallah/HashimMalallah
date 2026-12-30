@@ -39,15 +39,6 @@ $endif$
     <h1>$heading$</h1>
   </div>
 $endif$
-</header>
-<main id="main">
-$body$
-</main>
-<footer>
-  <a href="mailto:hmalallah@fsu.edu">hmalallah@fsu.edu</a>
-  <a href="https://orcid.org/0009-0001-8882-245X">ORCID</a>
-  <a href="https://www.linkedin.com/in/hashim-malallah-4528ab383/">LinkedIn</a>
-  <a href="cv.html"$if(cv)$ aria-current="page"$endif$>Curriculum vitae</a>
 $if(contact)$
   <a class="photo-source" href="https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline.jpg"
      aria-label="Banner photo credit and license for the cropped and shaded skyline"
@@ -58,6 +49,9 @@ $if(contact)$
     </svg>
   </a>
 $endif$
-</footer>
+</header>
+<main id="main">
+$body$
+</main>
 </body>
 </html>
