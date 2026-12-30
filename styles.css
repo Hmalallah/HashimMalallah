@@ -100,10 +100,13 @@ nav a:focus-visible { outline-color: white; }
   z-index: -1;
   background: linear-gradient(180deg,rgba(6,20,39,.7),rgba(11,27,50,.36) 40%,rgba(7,23,44,.42) 62%,rgba(8,20,37,.22));
 }
-.home { min-height: max(460px, 45vw); }
-.home .skyline { object-position: 50% 0%; }
-.research .skyline { object-position: 50% 18%; }
-.teaching .skyline { object-position: 50% 13%; }
+/* Reserve enough height for the tower bases and the waterfront. */
+.banner.home { min-height: 58vw; }
+.banner.research { min-height: 57vw; }
+.banner.teaching { min-height: 49vw; }
+.home .skyline { object-position: 41% 23%; }
+.research .skyline { object-position: 48% 27%; }
+.teaching .skyline { object-position: 24% 9%; }
 .contact .skyline { object-position: 50% 10%; }
 .headline { text-shadow: 0 2px 18px #03112777; padding: 72px 4% 12px; text-align: center; }
 .headline h1 {
@@ -111,7 +114,12 @@ nav a:focus-visible { outline-color: white; }
   letter-spacing: .09em;
   text-transform: uppercase;
 }
-.home .headline { padding: 94px 4% 128px; }
+.home .headline, .research .headline, .teaching .headline {
+  align-self: start;
+  padding: max(101px, 9vw) 4% 16px;
+}
+.research h1 { font-size: clamp(32px, 3.6vw, 72px); }
+.teaching .headline { padding-top: max(96px, 8vw); }
 .home h1 { margin-top: 19px; font-size: clamp(44px,5.1vw,110px); }
 .headline p { font: italic clamp(19px,1.8vw,33px)/1.45 Georgia,serif; color: white; text-wrap: balance; }
 footer { padding: 32px 0; border-top: var(--line); color: var(--muted); font-weight: 400; }
@@ -203,16 +211,11 @@ address { font-style: normal; font-size: 19px; }
 }
 @media (max-width: 760px) {
   body { font-size: 16px; }
-  .home .headline { padding: 115px 5% 54px; }
   .headline { padding: 100px 3% 10px; }
   .headline h1 { font-size: clamp(30px,8vw,46px); }
   .home h1 { font-size: clamp(34px,9.7vw,50px); margin-top: 14px; }
   .headline p { font-size: 17px; }
   .banner { min-height: clamp(270px, 53vw, 340px); }
-  .home { min-height: clamp(406px,82vw,490px); }
-  .home .skyline { object-position: 41% center; }
-  .research .skyline { object-position: 48% 25%; }
-  .teaching .skyline { object-position: 35% 18%; }
   .contact .skyline { object-position: 56% 18%; }
   .biography { display: flex; flex-direction: column; margin: 32px 0; }
   .biography h2 { margin-bottom: 24px; font-size: 32px; }
@@ -274,15 +277,21 @@ address { font-style: normal; font-size: 19px; }
   #pages { text-transform: none; font-size: 13px; letter-spacing: 0; }
 }
 
-/* Keep the type over the quieter portions of each skyline. */
 @media (min-width: 871px) {
-  .home .headline { padding: 80px 4% clamp(136px, 12vw, 205px); }
-  .research .skyline { object-position: 50% 5%; }
-  .teaching .skyline { object-position: 50% 0; }
-  .teaching .headline, .research .headline { padding-top: 44px; }
   .contact .skyline { object-position: 50% 0; }
 }
+/* Extend the sky behind the two-row navigation on narrow screens. */
 @media (max-width: 870px) {
+  .banner.home { --top-space: 157px; min-height: calc(var(--top-space) + max(348px, 58vw)); }
+  .banner.research { --top-space: 136px; min-height: calc(var(--top-space) + max(290px, 57vw)); }
+  .banner.teaching { --top-space: 95px; min-height: calc(var(--top-space) + max(253px, 49vw)); }
+  :is(.home, .research, .teaching) .headline { padding-top: 115px; }
+  :is(.home, .research, .teaching) .skyline {
+    top: var(--top-space);
+    height: calc(100% - var(--top-space));
+    mask-image: linear-gradient(transparent, black 65px);
+  }
+  .research .skyline { mask-image: linear-gradient(transparent, black 32px); }
   .banner::after {
     background: linear-gradient(180deg,rgba(7,22,40,.76),rgba(9,22,41,.55) 32%,rgba(5,20,42,.47) 76%,rgba(8,20,37,.2));
   }
