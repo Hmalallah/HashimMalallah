@@ -3,10 +3,14 @@ pagetitle: Teaching | Hashim Malallah
 description: Courses and student evaluations in political science at Florida State University.
 url: teaching.html
 teaching: true
+banner: teaching
+pixels: 2560
+scene: Kuwait City skyscrapers at night
+heading: Teaching
 ---
 
 ```{=html}
-<div class="page-title"><h1>Teaching</h1>
+<div class="page-title">
   <div class="jump"><a href="#instructor-of-record">Instructor of record</a>
     <a href="#teaching-assistant">Teaching assistant</a>
     <a href="#teaching-evaluations">Evaluations</a></div>

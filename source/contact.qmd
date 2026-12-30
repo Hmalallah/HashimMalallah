@@ -3,10 +3,14 @@ pagetitle: Contact | Hashim Malallah
 description: Email, professional profiles and mailing address for Hashim Malallah at Florida State University.
 url: contact.html
 contact: true
+banner: contact
+pixels: 1900
+scene: Kuwait City reflected in the bay at sunset
+heading: Contact
 ---
 
 ```{=html}
-<div class="page-title"><h1>Contact</h1></div>
+
 <div class="contact">
   <section>
     <h2 class="label">Email</h2>

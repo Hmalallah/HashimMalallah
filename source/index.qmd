@@ -2,13 +2,16 @@
 pagetitle: Hashim Malallah | Political Science
 description: Hashim Malallah studies international conflict, cooperation and U.S. foreign policy at Florida State University.
 home: true
+banner: home
+pixels: 2560
+scene: Kuwait Towers and Kuwait City under pink and blue clouds
+heading: Hashim Malallah
 ---
 
 ```{=html}
-<section class="hero about home" id="hello">
+<section class="biography" id="hello">
+  <h2>About</h2>
   <div>
-    <p class="label">Political Science</p>
-    <h1>Hashim Malallah</h1>
     <p class="greeting">Hello!</p>
     <p>I am a Ph.D.&nbsp;candidate in Political Science at Florida State University. I study international conflict and cooperation, primarily within the context of MENA politics and American foreign policy. My dissertation focuses on the intersection of domestic and international politics to explain variation in third-party support for conflict actors. Methodologically, my work combines causal inference techniques for observational data, machine learning, and text-as-data methods.</p>
     <p>My other projects examine the consequences of high-level diplomatic visits, with implications for interstate peace processes, host states’ policy concessions, recognition politics, and international oil trade.</p>
