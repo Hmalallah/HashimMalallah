@@ -3,8 +3,9 @@ pagetitle: Hashim Malallah | Political Science
 description: Hashim Malallah studies international conflict, cooperation and U.S. foreign policy at Florida State University.
 home: true
 banner: home
+photo: research
 pixels: 2560
-scene: Kuwait Towers and Kuwait City under pink and blue clouds
+scene: Kuwait Towers illuminated against the evening skyline
 heading: Hashim Malallah
 ---
 

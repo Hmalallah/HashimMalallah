@@ -4,8 +4,9 @@ description: Email, professional profiles and mailing address for Hashim Malalla
 url: contact.html
 contact: true
 banner: contact
-pixels: 1900
-scene: Kuwait City reflected in the bay at sunset
+photo: teaching
+pixels: 2560
+scene: Kuwait City skyscrapers at night
 heading: Contact
 ---
 

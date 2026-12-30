@@ -4,8 +4,9 @@ description: Publications and working papers on international conflict, diplomac
 url: research.html
 research: true
 banner: research
+photo: home
 pixels: 2560
-scene: Kuwait Towers illuminated against the evening skyline
+scene: Kuwait Towers and Kuwait City under pink and blue clouds
 heading: Research
 ---
 

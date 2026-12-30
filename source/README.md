@@ -10,4 +10,4 @@ The script uses the Pandoc supplied by Quarto and regenerates the six HTML files
 
 Keep the original PDF filenames when replacing a document. The original photo and flower are retained alongside the optimized WebP versions. The original site_libs folder is retained for compatibility with older published pages.
 
-The four photo headers use the banner name in the page metadata. Each name maps to a full-size WebP and a 960-pixel-wide version with the -small suffix. Keep the pixels field aligned with the larger file's width. All primary navigation links are visible at every breakpoint.
+In the page metadata, `banner` sets the header layout and `photo` selects the image for the header and link previews. Each photo has a full-size WebP and a 960-pixel-wide version with the `-small` suffix. When swapping images, move the `photo`, `scene` and `pixels` fields together. All primary navigation links are visible at every breakpoint.

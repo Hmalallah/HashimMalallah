@@ -4,8 +4,9 @@ description: Courses and student evaluations in political science at Florida Sta
 url: teaching.html
 teaching: true
 banner: teaching
-pixels: 2560
-scene: Kuwait City skyscrapers at night
+photo: contact
+pixels: 1900
+scene: Kuwait City reflected in the bay at sunset
 heading: Teaching
 ---
 
@@ -38,8 +39,8 @@ heading: Teaching
     <figcaption>U.S. Foreign Policy &nbsp;·&nbsp; Fall 2026</figcaption>
   </figure>
   <figure>
-    <blockquote>I want to say thank you for this class, it really made me feel confident in my choice of major and what I want to do for my career.</blockquote>
-    <figcaption>U.S. Foreign Policy &nbsp;·&nbsp; Fall 2025</figcaption>
+    <blockquote>Hashim’s performance was truly outstanding and i have never had a professor really bring a course alive like he did.</blockquote>
+    <figcaption>U.S. Foreign Policy &nbsp;·&nbsp; Fall 2026</figcaption>
   </figure>
 </aside>
 <section class="group" id="teaching-evaluations">
