@@ -11,6 +11,31 @@ research: true
     <a href="#working-papers">Working papers</a>
     <a href="#work-in-progress">Work in progress</a></div>
 </div>
+<div class="profile">
+  <section>
+    <h2 class="label">Research interests</h2>
+    <ul>
+      <li>International Relations</li>
+      <li>International Conflict and Cooperation</li>
+      <li>Foreign Policy</li>
+      <li>Palestine Question</li>
+      <li>Arab–Israeli Relations</li>
+      <li>Diplomacy</li>
+      <li>Alliances</li>
+      <li>Foreign Public Opinion</li>
+      <li>Domestic Politics of U.S. Foreign Policy</li>
+    </ul>
+  </section>
+  <section>
+    <h2 class="label">Methods</h2>
+    <ul>
+      <li>Quantitative Analysis</li>
+      <li>Causal Inference</li>
+      <li>Text Analysis</li>
+      <li>Survey Experiment</li>
+    </ul>
+  </section>
+</div>
 <section class="group" id="peer-reviewed-publications">
   <h2>Peer-reviewed publications</h2>
   <div>
@@ -26,7 +51,7 @@ research: true
   <div>
 <article id="mena">
       <h3>U.S. Foreign Policy and MENA Israeli Relations: A Quantitative Approach</h3>
-      <p class="meta">Revise and resubmit &nbsp;·&nbsp; <em>International Studies Quarterly</em></p>
+      <p class="meta">Revised and Resubmitted &nbsp;·&nbsp; <em>International Studies Quarterly</em></p>
       <div class="paper">
         <a class="line" href="Writing_Sample.pdf">Manuscript (PDF) ↗</a>
         <details>

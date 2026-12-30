@@ -28,10 +28,16 @@ teaching: true
     <div class="course"><h3>Introduction to American Government</h3><p class="meta">Fall 2022, Spring 2023, Fall 2024, Spring 2025</p></div>
   </div>
 </section>
-<figure class="quote">
-  <blockquote>“I really appreciated Professor Malallah’s ability to connect the course material to real-world events and issues in American foreign policy.”</blockquote>
-  <figcaption>Student evaluation &nbsp;·&nbsp; U.S. Foreign Policy, Fall 2026</figcaption>
-</figure>
+<aside class="voices" aria-label="Student evaluation excerpts">
+  <figure>
+    <blockquote>Out of all the classes I have taken at FSU, this is by far my favorite one. I learned so much and wish I could’ve taken this class sooner.</blockquote>
+    <figcaption>U.S. Foreign Policy &nbsp;·&nbsp; Fall 2026</figcaption>
+  </figure>
+  <figure>
+    <blockquote>I want to say thank you for this class, it really made me feel confident in my choice of major and what I want to do for my career.</blockquote>
+    <figcaption>U.S. Foreign Policy &nbsp;·&nbsp; Fall 2025</figcaption>
+  </figure>
+</aside>
 <section class="group" id="teaching-evaluations">
   <h2>Teaching evaluations</h2>
   <div>

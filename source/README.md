@@ -8,4 +8,4 @@ With Quarto installed, run this from the repository root.
 
 The script uses the Pandoc supplied by Quarto and regenerates the six HTML files. Open index.html locally to review the site. Commit the source and rendered files together. Preview branches are for review only. The published branch is gh-pages.
 
-Keep the original PDF filenames when replacing a document. If changing featured paper names or anchors, update both index.qmd and research.qmd. The original photo and flower are retained alongside the optimized WebP versions. The original site_libs folder is retained for compatibility with older published pages.
+Keep the original PDF filenames when replacing a document. The original photo and flower are retained alongside the optimized WebP versions. The original site_libs folder is retained for compatibility with older published pages.

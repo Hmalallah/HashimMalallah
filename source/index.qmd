@@ -5,36 +5,19 @@ home: true
 ---
 
 ```{=html}
-<section class="hero" id="hello">
+<section class="hero about home" id="hello">
   <div>
     <p class="label">Political Science</p>
     <h1>Hashim Malallah</h1>
-    <p class="role">Ph.D. Candidate at Florida State University</p>
-    <p class="intro">I study international conflict and cooperation in the Middle East and North Africa, with a focus on U.S. foreign policy. My dissertation examines how domestic and international politics shape which sides outside powers support in conflicts.</p>
+    <p class="greeting">Hello!</p>
+    <p>I am a Ph.D.&nbsp;candidate in Political Science at Florida State University. I study international conflict and cooperation, primarily within the context of MENA politics and American foreign policy. My dissertation focuses on the intersection of domestic and international politics to explain variation in third-party support for conflict actors. Methodologically, my work combines causal inference techniques for observational data, machine learning, and text-as-data methods.</p>
+    <p>My other projects examine the consequences of high-level diplomatic visits, with implications for interstate peace processes, host states’ policy concessions, recognition politics, and international oil trade.</p>
+    <p>Prior to FSU, I received my MA from New York University, and my BA from Temple University.</p>
     <div class="actions">
       <a class="button" href="research.html">View research &nbsp; →</a>
       <a class="line" href="Malallah_CV.pdf">View CV (PDF) &nbsp; ↗</a>
-      <a class="line bio-link" href="about.html">Full bio →</a>
     </div>
   </div>
   <img src="portrait.webp" width="800" height="1067" alt="Hashim Malallah by the water">
-</section>
-<section class="selected">
-  <div class="heading">
-    <h2>Selected research</h2>
-    <a class="line" href="research.html" aria-label="View all research">View all &nbsp; →</a>
-  </div>
-  <a class="item" href="research.html#mena">
-    <div>
-      <h3>U.S. Foreign Policy and MENA Israeli Relations: A Quantitative Approach</h3>
-      <p>Revise and resubmit &nbsp;·&nbsp; <em>International Studies Quarterly</em></p>
-    </div>
-  </a>
-  <a class="item" href="research.html#visits">
-    <div>
-      <h3>When Do Visits Lead to Concessions? Alliedness and Host-State Responses to U.S. Presidential Visits</h3>
-      <p>Working paper &nbsp;·&nbsp; With James Kim and Chamseul Yu</p>
-    </div>
-  </a>
 </section>
 ```
