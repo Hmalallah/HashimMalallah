@@ -131,6 +131,7 @@ nav a:focus-visible { outline-color: white; }
 footer { padding: 32px 0; border-top: var(--line); color: var(--muted); font-weight: 400; }
 footer a:first-child { margin-right: auto; }
 footer a { padding-block: 5px; }
+footer .photo-source { display: grid; place-items: center; width: 28px; min-height: 32px; }
 footer [aria-current] { color: var(--gold); }
 
 /* Biography */
@@ -170,8 +171,6 @@ details blockquote { margin: 10px 0 24px; padding-left: 20px; border-left: 2px s
 main .contact { grid-template-columns: 1fr 42%; padding: 56px 0; }
 .contact .item { padding-block: 13px; font: 23px var(--serif); }
 .email { display: inline-block; font: 32px var(--serif); margin-bottom: 48px; }
-.photo-credit { margin-bottom: 22px; font-size: 13px; color: var(--muted); }
-.photo-credit a { text-decoration: underline; text-underline-offset: 3px; }
 address { font-style: normal; font-size: 19px; }
 .cv { padding: 54px 0; }
 .cv p { margin: 16px 0 28px; }

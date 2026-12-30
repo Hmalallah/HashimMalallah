@@ -27,5 +27,4 @@ heading: Contact
     <a class="item" href="https://www.instagram.com/mhalallah">Instagram</a>
   </section>
 </div>
-<p class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline.jpg">Kuwait City Skyline</a> by Dss98 · Cropped and shaded for the banner · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a></p>
 ```
