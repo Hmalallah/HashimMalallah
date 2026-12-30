@@ -117,14 +117,14 @@ address { font-style: normal; font-size: 19px; }
 .profile .label { margin: 9px 0 0; }
 .profile ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; }
 .profile li {
-  padding: 6px 13px;
+  padding: 6px 10px;
   border-radius: 6px;
   background: #e6edef;
   color: #203e52;
   font-size: 15px;
   line-height: 1.45;
 }
-.profile section + section li { background: #f4ead5; color: #684c1f; }
+.profile section + section li { font-size: 14px; background: #f4ead5; color: #684c1f; }
 
 /* Student voices */
 .voices { display: grid; grid-template-columns: 1fr 1fr; padding: 42px 0; }
