@@ -11,12 +11,12 @@ heading: Teaching
 
 ```{=html}
 <div class="page-title">
-  <div class="jump"><a href="#instructor-of-record">Instructor of record</a>
-    <a href="#teaching-assistant">Teaching assistant</a>
-    <a href="#teaching-evaluations">Evaluations</a></div>
+  <div class="jump"><a href="#instructor-of-record">Instructor of Record</a>
+    <a href="#teaching-assistant">Teaching Assistant</a>
+    <a href="#teaching-evaluations">Teaching Evaluations</a></div>
 </div>
 <section class="group" id="instructor-of-record">
-  <h2>Instructor of record</h2>
+  <h2>Instructor of Record</h2>
   <div>
 <p id="florida-state-university" class="label">Florida State University</p>
     <div class="course"><h3>U.S. Foreign Policy</h3><p class="meta">Fall 2025, Spring 2026, Fall 2026</p></div>
@@ -24,7 +24,7 @@ heading: Teaching
   </div>
 </section>
 <section class="group" id="teaching-assistant">
-  <h2>Teaching assistant</h2>
+  <h2>Teaching Assistant</h2>
   <div>
 <p id="florida-state-university-1" class="label">Florida State University</p>
     <div class="course"><h3>Political Science Research Methods</h3><p class="meta">Fall 2026</p></div>
@@ -43,7 +43,7 @@ heading: Teaching
   </figure>
 </aside>
 <section class="group" id="teaching-evaluations">
-  <h2>Teaching evaluations</h2>
+  <h2>Teaching Evaluations</h2>
   <div>
 <article>
       <h3>U.S. Foreign Policy</h3>
